@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Email Spam Detection</title>
+</head>
+
+<body>
+    <div class="overlay">
+
+        <div class="container">
+
+            <div style="background:#222;padding:10px;color:white">
+
+                <a href="/home" style="color:white;margin-right:20px">Home</a>
+
+                <a href="/logout" style="color:white">Logout</a>
+
+            </div>
+
+            <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+            <h2>Email Spam Detection System</h2>
+
+            <form action="/predict" method="post">
+                <textarea name="message" placeholder="Enter email message"></textarea>
+                <br>
+                <button type="submit">Check Spam</button>
+            </form>
+
+            <h3>{{ prediction }}</h3>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
