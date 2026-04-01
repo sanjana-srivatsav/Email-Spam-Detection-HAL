@@ -69,42 +69,27 @@ The dataset is used to train the machine learning model for accurate classificat
   Email Spam Detection Project/
   
 │
-
 ├── dataset/
-
 │   └── spam.csv
-
 │
 
 ├── static/
-
 │   ├── bg (background image)
-
 │   └── style.css
-
 │
+
 ├── templates/
-
 │   ├── admin.html
-
 │   ├── home.html
-
 │   ├── index.html
-
 │   ├── login.html
-
 │   └── register.html
-
 │
 
 ├── app.py
-
 ├── train_model.py
-
 ├── spam_model.pkl
-
 ├── vectorizer.pkl
-
 ├── users.db
 
 ---
